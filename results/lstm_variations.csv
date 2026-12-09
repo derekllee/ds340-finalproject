@@ -1,0 +1,5 @@
+variation,test_windows,LSTM_MAE,best_simple_average_MAE,improvement
+"Last 5 games, all inputs",21631,2.7366006,2.6812742,-0.05532646
+"Last 10 games, all inputs",19176,2.6042974,2.685983,0.08168554
+"Last 20 games, all inputs",14663,2.5466077,2.6919777,0.14537
+"Last 10 games, points only",19176,2.6818476,2.685983,0.0041353703
