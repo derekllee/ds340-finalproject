@@ -1,6 +1,6 @@
 # Expected Shooting Stats in the NBA
 
-DS 340 (Fall 2026) final project by **Derek Lee** and **Marco Vuono**.
+DS 340 (Fall 2026) final project by **Derek Lee** and **Marco Vuono**. README.md was created by AI (Claude).
 
 | Notebook | Open |
 | --- | --- |
